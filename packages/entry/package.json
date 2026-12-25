@@ -118,7 +118,7 @@
     "frame-forwarding/lib/electron/preload.d.ts"
   ],
   "dependencies": {
-    "fflate": "0.8.2",
+    "fflate": "0.8.3",
     "fontkit": "2.0.4",
     "saxes": "6.0.0"
   },
